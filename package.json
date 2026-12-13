@@ -1,0 +1,31 @@
+{
+  "name": "funframe-studio",
+  "version": "1.0.0",
+  "description": "FUNFRAME STUDIO - Modern Interactive Digital Photobooth with 90+ Creative Frames",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "photobooth",
+    "photo-editor",
+    "camera",
+    "frames",
+    "interactive",
+    "web-app"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/USERNAME/funframe-studio.git"
+  },
+  "bugs": {
+    "url": "https://github.com/USERNAME/funframe-studio/issues"
+  },
+  "homepage": "https://github.com/USERNAME/funframe-studio#readme"
+}
